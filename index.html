@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FindPet</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f7f8;
+      text-align: center;
+      padding: 60px 20px;
+    }
+    h1 { color: #16846c; }
+  </style>
+</head>
+<body>
+  <h1>🐾 FindPet</h1>
+  <h2>Welcome to FindPet!</h2>
+  <p>Smart Pet Identification System</p>
+  <p>Our platform is currently under development.</p>
+  <p id="tag"></p>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const tagId = params.get("tag");
+
+    if (tagId) {
+      document.getElementById("tag").textContent =
+        "Pet Tag ID: " + tagId;
+    }
+  </script>
+</body>
+</html>
